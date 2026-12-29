@@ -1,0 +1,19 @@
+{
+  "name": "ourlovepile",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "ourlovepile", "database_id": "00000000-0000-0000-0000-000000000000" }
+  ],
+  // Once an hour: the "waiting for you" email, and the clean-up of old data.
+  "triggers": { "crons": ["0 * * * *"] },
+  "vars": {
+    // Change this after you verify your own domain in Resend.
+    "MAIL_FROM": "Our Love Pile <onboarding@resend.dev>",
+    // Shown on the "About and privacy" page. Use an address you're happy to make public.
+    "CONTACT_EMAIL": "",
+    // Optional: the site key of a Cloudflare Turnstile widget (its secret goes in TURNSTILE_SECRET).
+    "TURNSTILE_SITE": ""
+  }
+}

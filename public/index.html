@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Our Love Pile</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Things heartbreak left behind. Pick one up, or leave your own. No account, no name.">
+<link rel="icon" href="/img/key.webp"><link rel="stylesheet" href="/style.css"></head><body>
+<header><div><h1>Our Love Pile</h1><p>Things heartbreak left behind. Pick one up.</p><p class="line">From the pineapples to the kiwis of the world</p></div></header>
+<main id="pile" aria-label="The pile"></main>
+<footer><button class="go" id="addBtn">Leave something</button><button id="digBtn">Dig through it</button><p class="small"><a href="/about">About, rules and privacy</a></p></footer>
+
+<dialog id="read" aria-label="A note from the pile"><div class="in"><img id="rImg" alt=""><p id="rText"></p>
+<div class="row"><button class="go" id="likeBtn">Like it</button><button id="leaveBtn">Leave it</button></div>
+<button class="text" id="reportBtn">Report this</button></div></dialog>
+
+<dialog id="add" aria-labelledby="addT"><div class="in"><div class="top"><h2 id="addT">Leave something</h2><button class="text" id="addX">Close</button></div>
+<section id="s1" class="in" style="padding:0"><p>What did it leave behind?</p><div id="grid"></div></section>
+<section id="s2" class="in" style="padding:0" hidden><img id="made" alt=""><button class="text" id="redoBtn">Pick something else</button>
+<label for="note">What does it hold?</label><textarea id="note" rows="4" maxlength="400" placeholder="What I never got to say…"></textarea>
+<p class="small">No names, workplaces or anything that points to a real person.</p>
+<label class="trap" aria-hidden="true">Website <input id="website" tabindex="-1" autocomplete="off"></label>
+<label class="check"><input type="checkbox" id="adult"> I'm 18 or over</label>
+<div id="human"></div><p id="noteMsg" class="msg err" role="alert" hidden></p>
+<button class="go" id="postBtn">Drop it on the pile</button><p class="small">We don't ask your name. Someone reads each note before it appears, but nobody is watching live.</p></section>
+<section id="s3" class="in" style="padding:0" hidden><p id="doneMsg"></p><p>Want to take it back one day? <b>Save this private link.</b> It's the only way, and it can't be recovered.</p><p class="msg" id="link"></p><div class="row"><button id="copyBtn">Copy the link</button><button class="go" id="doneBtn">Back to the pile</button></div></section>
+<p class="msg"><b>Feeling unsafe or thinking about ending your life?</b> In the US, call or text 988 any time. Elsewhere, <a href="https://findahelpline.com" target="_blank" rel="noopener">findahelpline.com</a> lists free lines by country. If you're in immediate danger, call your local emergency number.</p></div></dialog>
+<script src="/pile.js" type="module"></script></body></html>

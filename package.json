@@ -1,0 +1,28 @@
+{
+  "name": "ourlovepile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler d1 migrations apply DB --remote && wrangler deploy",
+    "dev": "wrangler d1 migrations apply DB --local && wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "DB": {
+        "description": "Holds the notes. Keep the suggested name."
+      },
+      "OWNER_EMAIL": {
+        "description": "Where you get notifications and login links. Use the email of your Resend account."
+      },
+      "RESEND_KEY": {
+        "description": "Your API key from [resend.com](https://resend.com/api-keys). It starts with re_."
+      },
+      "CONTACT_EMAIL": {
+        "description": "Optional. An address shown publicly on the About page. Leave empty to show none."
+      }
+    }
+  }
+}
